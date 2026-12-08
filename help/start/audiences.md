@@ -7,16 +7,16 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
-source-wordcount: '326'
-ht-degree: 100%
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
+workflow-type: tm+mt
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # Arbeiten mit Zielgruppen {#gs-audiences}
 
 Mit der Komposition föderierter Zielgruppen in Experience Platform können Sie [Kompositionen erstellen](../compositions/home.md). Dabei können Sie verschiedene Aktivitäten in einer visuellen Arbeitsfläche nutzen, um Zielgruppen zu erstellen und sie im Adobe Experience Platform Audience Portal zu speichern.
 
-Anschließend können Sie können diese Zielgruppe in Journey Optimizer als Ziel auswählen oder für ein beliebiges von Adobe Experience Platform unterstütztes Ziel aktivieren.
+Anschließend können Sie diese Zielgruppe in Journey Optimizer als Ziel auswählen oder für ein beliebiges von Adobe Experience Platform unterstütztes Ziel aktivieren.
 
 ## Zielgruppenerstellung mit Kompositionen {#creation}
 
@@ -24,9 +24,19 @@ Um Zielgruppen mithilfe der Komposition föderierter Zielgruppen zu erstellen, m
 
 Zielgruppen, die mithilfe der Komposition föderierter Daten von Adobe erstellt wurden, enthalten alle in der Aktivität **[!UICONTROL Zielgruppe speichern]** ausgewählten Felder und werden im Zielgruppenportal zusammen mit allen Adobe Experience Platform-Zielgruppen gespeichert.
 
-Nach der Ausführung der Komposition wird die resultierende Zielgruppe in Adobe Experience Platform als externe Zielgruppe gespeichert und in Adobe Real-Time Customer Data Platorm und/oder Adobe Journey Optimizer zur Verfügung gestellt.
+Nach der Ausführung der Komposition wird die resultierende Zielgruppe in Adobe Experience Platform als externe Zielgruppe gespeichert und in Adobe Real-Time Customer Data Platform und/oder Adobe Journey Optimizer zur Verfügung gestellt.
 
 Sie können diese Zielgruppen für jedes von Adobe Experience Platform unterstützte Ziel aktivieren. Informationen zum Arbeiten mit Zielen in [Adobe Experience Platform](https://experienceleague.adobe.com/de/docs/experience-platform/destinations/home){target="_blank"}
+
+>[!IMPORTANT]
+>
+>Bevor Sie eine Zielgruppe mit Federated Audience-Komposition erstellen, stellen Sie sicher, dass die Quelldaten in Ihrem Data Warehouse die Datenhygieneanforderungen erfüllen. Nicht unterstützte Zeichen in den Quelldaten können dazu führen, dass die Erstellung von Zielgruppen in Audience Portal fehlschlägt.
+>
+>Beispiele für nicht unterstützte Zeichen:
+>* umgekehrter Schrägstrich (`\`)
+>* Doppeltes Anführungszeichen (`"`) innerhalb eines Werts
+>* Doppeltes Anführungszeichen gefolgt von einem Komma (`"",`), z. B.: `""Nation Wide Financial"", Investment`
+>* Steuerzeichen wie `\u0000` und `\u0002`
 
 >[!NOTE]
 >
