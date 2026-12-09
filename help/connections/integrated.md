@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
-workflow-type: ht
-source-wordcount: '4385'
-ht-degree: 100%
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
+workflow-type: tm+mt
+source-wordcount: '4460'
+ht-degree: 98%
 ---
 # Erstellen von Verbindungen in der Benutzeroberfläche von Experience Platform
 
@@ -182,7 +182,7 @@ Wenn Sie **[!UICONTROL Einfache Authentifizierung]** auswählen, können Sie die
 | Feld | Beschreibung |
 | ----- | ----------- |
 | Server | Der Name des DataBricks-Servers. |
-| Passwort | Das Zugriffstoken für den DataBricks-Server. Weitere Informationen zu diesem Wert finden Sie in der [DataBricks-Dokumentation zu persönlichen Zugriffstoken](https://docs.databricks.com/aws/en/dev-tools/auth/pat){target="_blank"}. |
+| Kennwort | Das Zugriffstoken für den DataBricks-Server. Weitere Informationen zu diesem Wert finden Sie in der [DataBricks-Dokumentation zu persönlichen Zugriffstoken](https://docs.databricks.com/aws/en/dev-tools/auth/pat){target="_blank"}. |
 
 Wenn Sie **[!UICONTROL OAuth2-Authentifizierungs-Code]** auswählen, können Sie die folgenden Informationen hinzufügen:
 
@@ -229,6 +229,7 @@ Wenn Sie **[!UICONTROL Einfache Authentifizierung]** auswählen, können Sie die
 | Feld | Beschreibung |
 | ----- | ----------- |
 | Service-Konto | Die E-Mail-Adresse Ihres Service-Kontos. Weitere Informationen finden Sie unter [Dokumentation zu Google Cloud-Service-Konten](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}. |
+| Schlüsseldateipfad | Fügen Sie den vollständigen JSON-Inhalt der Google Cloud Service-Kontoschlüsseldatei genau so ein, wie er von Google Cloud heruntergeladen wurde. Schließen Sie das gesamte JSON-Objekt ein, von der öffnenden geschweiften Klammer (`{`) bis zur schließenden geschweiften Klammer (`}`).<br><br>**Wichtig:** Das Feld **Schlüsseldateipfad** erwartet den vollständigen JSON-Inhalt der Schlüsseldatei des Service-Kontos, keinen Dateipfad. Geben Sie keinen Dateipfad, partiellen JSON-Inhalt oder eine geänderte Version der Schlüsseldatei ein. |
 
 Wenn Sie **[!UICONTROL OAuth2-Autorisierungs-Code]** auswählen, können Sie die folgenden Anmeldeinformationen hinzufügen:
 

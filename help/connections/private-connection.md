@@ -1,13 +1,11 @@
 ---
 title: Herstellen einer Verbindung zu einer Komposition föderierter Zielgruppen über eine private Verbindung
 description: Erfahren Sie, wie Sie eine Komposition föderierter Zielgruppen über eine private Verbindung einrichten und eine Verbindung herstellen. Das betrifft auch PrivateLink oder ein Site-zu-Site-VPN.
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
-workflow-type: ht
-source-wordcount: '1634'
-ht-degree: 100%
-
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
+workflow-type: tm+mt
+source-wordcount: '1600'
+ht-degree: 96%
 ---
-
 
 # Private Verbindung zu einer Komposition föderierter Zielgruppen
 
@@ -146,8 +144,10 @@ Sie können jetzt Ihre VPN-Tunnel in Ihrem Azure-VNet-Gateway konfigurieren. Wei
 
 Um eine Verbindung mit Google Big Query herzustellen, müssen Sie zunächst ein Google Cloud Platform-High-Availability-VPN-Gateway und einen Cloud-Router erstellen.
 
-Sobald Sie Ihr GCP-HA-VPN-Gateway und Ihren Cloud-Router eingerichtet haben, geben Sie die folgenden Details an die Adobe-Kundenunterstützung weiter: **GCP-HA-VPN-Gateway**, **IP von Private Service Connect (PSC)**, und die **Nummer des autonomen Systems (ASN)**.
+Nachdem Sie Ihr GCP HA VPN-Gateway und Ihren Cloud-Router eingerichtet haben, teilen Sie die folgenden Details mit Ihrem Adobe-Kundenbetreuer:
 
-Mit diesen Details kann Adobe die für Ihre Verbindung erforderlichen VPN-Tunnel einrichten. Nach der Einrichtung der VPN-Tunnel stellt Adobe die **öffentlichen und privaten IP-Adressen des VPN-Tunnels**, **vorab freigegebene Schlüssel** sowie eine **Nummer eines autonomen Systems** bereit.
+* GCP HA VPN Gateway Details
+* IP-Adresse für Private Service Connect (PSC)
+* Autonomous System Number (ASN)
 
-Sie können jetzt Ihre VPN-Tunnel in Ihrem Google Cloud Platform-Konto konfigurieren. Weitere Informationen finden Sie im [Handbuch zum Herstellen von HA-VPN-Verbindungen](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=de).
+Sie können jetzt die VPN-Tunnel in Ihrem Google Cloud Platform-Konto konfigurieren. Weitere Informationen finden Sie in der Google Cloud-Dokumentation unter [Handbuch zum Erstellen von HA-VPN-Verbindungen](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws?hl=de).
